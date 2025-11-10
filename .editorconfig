@@ -1,0 +1,4 @@
+[*.cs]
+
+# CS9113: Параметр не прочитан.
+dotnet_diagnostic.CS9113.severity = warning

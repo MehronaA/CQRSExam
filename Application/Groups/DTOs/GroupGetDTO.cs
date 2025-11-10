@@ -1,0 +1,14 @@
+using System;
+
+namespace Application.Groups.DTOs;
+
+public class GetGroupDTO
+{
+    public int Id { get; set; }
+    public string Name { get; set; } = null!;
+    public int CourseId { get; set; }
+    public int RequiredStudents { get; set; }
+    public bool IsActive { get; set; }
+    public DateOnly StartedAt { get; set; }
+    public DateOnly FinishedAt { get; set; }
+}
